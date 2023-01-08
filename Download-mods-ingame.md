@@ -1,6 +1,23 @@
 iiii actually lied
 
-# How to download mods Ingame
+# BIG NOTE: 
+
+if the mod doesn't load, go to mods, select the assets mod folder and MAKE SURE THERE ARE NOT 2 folders with the mod name inside
+
+just 1 folder with the assets in, so it will not load
+
+Example: 
+
+## NO
+
+![imagen_2023-01-08_122356022](https://user-images.githubusercontent.com/99614368/211193469-a996054d-cd24-47f2-9b3a-8169fcea8b87.png)
+
+## YES
+
+![imagen_2023-01-08_122449775](https://user-images.githubusercontent.com/99614368/211193509-3feaeb03-0847-4527-90e3-e313919f347e.png)
+
+
+## How to download mods Ingame
 
 First load the game, go to mods and press 7
 
